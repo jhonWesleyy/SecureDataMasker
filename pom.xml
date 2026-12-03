@@ -73,12 +73,12 @@
     <maven-deploy-plugin.version>3.2.0</maven-deploy-plugin.version>
     <maven-site-plugin.version>3.22.0</maven-site-plugin.version>
     <maven-dependency-plugin.version>3.11.0</maven-dependency-plugin.version>
-    <maven-help-plugin.version>3.5.2</maven-help-plugin.version>
+    <maven-help-plugin.version>3.6.0</maven-help-plugin.version>
     <maven-toolchains-plugin.version>3.3.0</maven-toolchains-plugin.version>
 
     <!-- D9: Error Prone + NullAway in JSpecify mode (docs/phase-2-findings.md, section 2). -->
-    <error-prone.version>2.52.0</error-prone.version>
-    <nullaway.version>0.14.3</nullaway.version>
+    <error-prone.version>2.53.0</error-prone.version>
+    <nullaway.version>0.14.4</nullaway.version>
 
     <!-- SpotBugs + Find Security Bugs (spec 10.3). Exclusions: config/spotbugs-exclude.xml. -->
     <spotbugs-maven-plugin.version>4.10.5.0</spotbugs-maven-plugin.version>
@@ -99,7 +99,7 @@
     <maven-javadoc-plugin.version>3.12.0</maven-javadoc-plugin.version>
 
     <!-- ADR-009: Spotless with palantir-java-format. -->
-    <spotless-maven-plugin.version>3.11.0</spotless-maven-plugin.version>
+    <spotless-maven-plugin.version>3.12.0</spotless-maven-plugin.version>
     <palantir-java-format.version>2.103.0</palantir-java-format.version>
   </properties>
 
